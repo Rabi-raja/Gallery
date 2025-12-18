@@ -1,0 +1,119 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #FAF0E6;
+}
+ body .pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+  width: 100%;
+  height: 600px;
+  position: relative;
+}
+
+.Headerimg {
+  position: absolute;
+  width: 100%;   /* for responsive */
+  max-width: 1950px;
+  height: auto;
+  max-height: 600px;
+  
+}
+.Heading
+{
+  position: absolute;
+  font-size: 2vw;
+  font-family: "Pacifico", cursive;
+  text-align: left;
+  color: white;
+  margin-top: 150px;
+  margin-left: 80px;
+}
+.Heading h1{
+  font-size: 3vw;
+  font-family: "Pacifico", cursive;
+}
+.Heading span
+{
+ 
+  font-size: 2vw;
+  font-family: "Pacifico", cursive;
+}
+section{
+  width: 100%;
+  
+}
+.nextContainer
+{
+  margin-top: 50px;
+  font-size: 100px;
+  text-align: center;
+  
+}
+.Bt1, .Bt2, .Bt3, .Bt4, .Bt5
+{
+  font-family: "Pacifico", cursive;
+background-color:#014b67;
+color: white;
+border: 20px solid transparent;
+border-radius: 40px;
+font-size: 40px;
+padding: 10px;
+margin: 10px;
+box-shadow: 25px 25px 25px rgb(55, 54, 54);
+cursor: pointer;
+align-items: center;
+}
+.Bt1:hover 
+{
+  font-size: 60px;
+
+}
+.Bt2:hover 
+{
+  font-size: 60px;
+
+}
+.Bt3:hover 
+{
+  font-size: 60px;
+
+}
+.Bt4:hover 
+{
+  font-size: 60px;
+
+}
+.Bt5:hover 
+{
+  font-size: 60px;
+
+}
+.cpy
+{
+  width: 100%;
+  height: auto;
+  
+  margin-top: 150px;
+  margin-bottom: 0px;
+  text-align: center;
+  
+}
+.cpy a
+{
+ 
+  color: #014b67;
+  font-size: 1vw;
+  text-align: center;
+}
+
+
+
+
